@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: dreamfactory
+  labels:
+    app.kubernetes.io/name: dreamfactory
+    app.kubernetes.io/managed-by: flux

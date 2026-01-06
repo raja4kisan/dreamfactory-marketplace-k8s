@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: dreamfactory-config
+  namespace: dreamfactory
+data:
+  # Database Configuration
+  DB_DRIVER: "mysql"
+  # These will be substituted by Flux from the ARM template outputs
+  # DB_HOST: value injected via Flux postBuild substitution
+  # DB_USERNAME: value injected via Flux postBuild substitution
+  # DB_PASSWORD: value injected via Flux postBuild substitution
+  # DB_DATABASE: value injected via Flux postBuild substitution
+  
+  # Cache Configuration
+  CACHE_DRIVER: "redis"
+  # CACHE_HOST: value injected via Flux postBuild substitution
+  # CACHE_PORT: value injected via Flux postBuild substitution
+  # CACHE_PASSWORD: value injected via Flux postBuild substitution
+  
+  # Application Configuration
+  # APP_KEY: value injected via Flux postBuild substitution (license key)
+  APP_ENV: "production"
+  APP_DEBUG: "false"
+  APP_LOG_LEVEL: "warning"
+  
+  # Additional DreamFactory Settings
+  DF_INSTALL: "true"
+  DF_ENABLE_WINDOWS_AUTH: "false"
